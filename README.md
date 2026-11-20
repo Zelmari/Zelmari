@@ -4,6 +4,9 @@ Computer Science student at the University of Reading. Into building whatever se
 
 ## Main Projects
 
+- **[seaside](https://github.com/Zelmari/seaside)** — A wayland compositor for arch linux, tailored to tiling workflows, and low response times for gaming etc.
+- **[conch](https://github.com/Zelmari/conch)** — TO BE MADE, will be a desktop shell ideally paired with seaside. Inspired by quickshell, with the goal of being simpler to script and having a much lower memory footprint.
+
 - **[zedarchive](https://zedarchive.com)** — media tracker for tv, anime, movies, and books. next.js, postgres, drizzle, cloudflare workers. shelves, friends, group chats, import/export
 - **[lumina](https://github.com/Zelmari/lumina)** — a tiling window manager for MacOS, heavily inspired by Hyprland
 
