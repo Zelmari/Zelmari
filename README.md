@@ -11,7 +11,7 @@ Computer Science student at the University of Reading. Into building whatever se
 
 ## Stack
 
-`rust` `java` `python` `typescript` `sql`  
+`c++` `rust` `java` `python` `typescript` `sql`  
 `react` `next.js` `node` `postgres` `drizzle` `cloudflare workers`  
 `git` `linux`  
 `agents`
